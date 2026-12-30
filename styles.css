@@ -105,3 +105,4 @@ main .duo .case{margin:0}.res{margin-top:10px;color:#67e8f9;font-weight:600}
 .cert i{display:grid;place-items:center;width:76px;height:76px;border-radius:50%;font-style:normal;font-size:2.1rem;background:linear-gradient(135deg,#6366f1,#db2777);box-shadow:0 0 28px #a78bfa66}
 .cert h3{margin-top:14px}.cert .line{margin:auto 0 0;transform:none}.cert p{margin-bottom:14px}
 @media(max-width:700px){.certs{grid-template-columns:1fr}}
+@media(min-width:960px){.steps{grid-template-columns:repeat(5,1fr)}.steps .card{padding:16px}}
